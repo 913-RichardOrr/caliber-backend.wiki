@@ -1,1 +1,0 @@
-This will describe all of the resources we used and how to set them up.
