@@ -1,1 +1,0 @@
-Set up script for relational database
